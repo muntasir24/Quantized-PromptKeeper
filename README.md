@@ -1,5 +1,20 @@
 # Quantization for Efficient PromptKeeper System Prompt Protection
+<h2 align="center">🔬 How INT8 Became the Selected Surrogate</h2>
 
+<p align="center">
+  <img
+    src="assets/int8-surrogate-selection.svg"
+    alt="Animated validation pipeline showing how INT8 was selected as the PromptKeeper surrogate"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <em>
+    FP16 reference → frozen-response rescoring → preservation evaluation →
+    memory comparison → INT8 selection.
+  </em>
+</p>
 <p align="center">
   <img src="assets/Process.png" alt="Animated reproduction pipeline" width="920" />
 </p>
