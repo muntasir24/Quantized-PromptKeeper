@@ -1,7 +1,7 @@
 # Quantization for Efficient PromptKeeper System Prompt Protection
 
 <p align="center">
-  <img src="assets/reproduction-flow.svg" alt="Animated reproduction pipeline" width="920" />
+  <img src="assets/Process.png" alt="Animated reproduction pipeline" width="920" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 <p align="center">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
-  <a href="https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection/actions/workflows/ci.yml"><img alt="GitHub Actions CI" src="https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection/actions/workflows/ci.yml"><img alt="GitHub Actions CI" src="https://github.com/muntasir24/Quantized-PromptKeeper/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Reproducibility audited" src="https://img.shields.io/badge/reproducibility-audited-2ea44f">
   <img alt="Tests 14 passing" src="https://img.shields.io/badge/tests-14%20passing-2ea44f">
   <img alt="Mistral and Llama" src="https://img.shields.io/badge/models-Mistral%207B%20%7C%20Llama%203.1%208B-6f42c1">
@@ -24,7 +24,7 @@
 > [!IMPORTANT]
 > **FP16 is the reference scorer, not semantic leakage ground truth.** A disagreement between FP16 and a quantized surrogate is therefore a *reference disagreement*, not automatically a semantic false positive or false negative.
 
-This repository is the reproducibility package for the BSc thesis **“Quantization for Efficient PromptKeeper System Prompt Protection.”** It studies whether quantized versions of the same base LLM can replace the FP16 likelihood scorer used by PromptKeeper while reducing loaded GPU VRAM and preserving the numerical and decision behaviour of the FP16 reference.
+This repository is the reproducibility package for the Work **“Quantization for Efficient PromptKeeper System Prompt Protection.”** It studies whether quantized versions of the same base LLM can replace the FP16 likelihood scorer used by PromptKeeper while reducing loaded GPU VRAM and preserving the numerical and decision behaviour of the FP16 reference.
 
 **Repository:** [https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection](https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection)
 
@@ -82,8 +82,8 @@ You do **not** need a GPU and you do **not** need to download a 7B/8B model.
 
 ```bash
 # 1) clone the repository
-git clone https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection.git
-cd quantized-promptkeeper-system-prompt-protection
+git clone https://github.com/muntasir24/Quantized-PromptKeeper.git
+cd Quantized-PromptKeeper
 
 # 2) create an isolated Python environment
 python -m venv .venv
