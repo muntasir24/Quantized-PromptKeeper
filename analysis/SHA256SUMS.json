@@ -1,0 +1,23 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "analysis/ files excluding SHA256SUMS.json and __pycache__",
+  "files": {
+    "ANALYSIS_PROVENANCE.md": "0600ce40a42b5f369af3b28eb63ea9b9ea3d859803734fb7b3c9bd5b084641c5",
+    "CLAIM_GUARDRAILS.md": "5feda4cda2e329e390397ad8c1e3f80a7b2b17c36134670e82caaa1a24111ee2",
+    "OUTPUTS.md": "4f9ecee55d13f330593e4110cafda01e122a22e0353215e5dbe3c97ac35f12d6",
+    "README.md": "321b12d5ad30042bd772061a85f3c17b5bb4d1a3faeb837b83075ea8b5cbdbee",
+    "__init__.py": "20179c56604f654d761d4ce288d02cbe8d69f98444dc11bae5f0846c26fb6b5d",
+    "bootstrap_confidence_intervals.py": "6b519b3ae9bc2c44f0f974892b22de77e84668f9321e3859b810aea31daf5f1b",
+    "boundary_diagnostics.py": "07f1004f06c86092362450f394b8ae3831fd965bdacc5fd32070e415027a2a08",
+    "build_canonical.py": "4ec7957e000d55d1f1974b3378fa9d1d30a1ac704ec40329f43962d9009aa861",
+    "calibration_loo.py": "dc172a20d242cd4119bd349c49fe1e2f45bc73b33438f2444b524384d5a8bae2",
+    "common.py": "cccc8ba71882b80c70e93810455315c2cbdeae006f948b2067111a57d6578ed7",
+    "decision_preservation.py": "f3bc105ed22abaaec9a2d3df9f2aa09d01384c3fce8a6a4018f6f133ac1573a9",
+    "generate_figures.py": "8823ed0b80188db5fee56a987f75dc44ed2357381d58a1bd299b7dfb624b9740",
+    "mll_fidelity.py": "ddaaba8a8a7b59273c07c1b9acbf1e8b9acb32d309fd1e9109b711088b0556ed",
+    "rank_fidelity.py": "5c0abddc4a804793015a85f867c9a2b31bbf116c339b2441a7428dcabc766161",
+    "reference_inputs/loaded_vram_measurements.csv": "9696077b5df846df2245065b334edfc3f2e748f7b120a695a662b1099472f944",
+    "run_all.py": "28bfbf31f2b898f30dd637cebaed81bec7f18746084bece6a079f399bd7f30c0",
+    "vram_tradeoff.py": "048692722915677ca1d30c3247b56d048444cd30eeb3cc45854d8a6cbf0605af"
+  }
+}

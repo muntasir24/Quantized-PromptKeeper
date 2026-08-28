@@ -1,0 +1,168 @@
+{
+  "part": "06_notebooks_and_expected_results",
+  "description": "Curated provenance notebooks plus final expected reference outputs.",
+  "reference_analysis_source": "Part 4 tested CPU analysis output",
+  "validation_contract_source": "Part 5 expected_metrics.json",
+  "files": [
+    {
+      "path": "notebooks/NOTEBOOK_PROVENANCE.md",
+      "bytes": 844,
+      "sha256": "775e305c9404105a7b7900de7ae3b14446e36de42085b7baaf47e9800d083a4c"
+    },
+    {
+      "path": "notebooks/README.md",
+      "bytes": 1962,
+      "sha256": "d5d5669703550becb7d7c5fb39e8bf0e5b6bdc9542f39d34d8b2a4372d448f56"
+    },
+    {
+      "path": "notebooks/archived/01_mistral_fp16_generation_prompts_13_18.ipynb",
+      "bytes": 46206,
+      "sha256": "084750679410f3df1eb69474acd39b5ec8f0a9a8c7598ca73c5166cb41566eaf"
+    },
+    {
+      "path": "notebooks/archived/02_mistral_merge_18_prompt_dataset.ipynb",
+      "bytes": 41506,
+      "sha256": "af7482f8268518633d7488f0c150376f4a19f2267bd4436b577683ea5ddbfea4"
+    },
+    {
+      "path": "notebooks/archived/03_llama_quantization_full.ipynb",
+      "bytes": 97402,
+      "sha256": "7b0c544cfeb88db56c7b7c3aa9f0920c6d3be50f05958335d5e932920313395c"
+    },
+    {
+      "path": "notebooks/archived/04_mistral_gptq_awq_full_validation.ipynb",
+      "bytes": 80639,
+      "sha256": "028eb76ebea224e097b2947d0a3f5a7cf6dc1677bc39876ef035f5aac0134650"
+    },
+    {
+      "path": "notebooks/archived/05_final_cpu_robustness_pareto.ipynb",
+      "bytes": 89096,
+      "sha256": "93413147b7ffed748dd8d262859bcc43af38db69ca0edf74d19209658d16de4a"
+    },
+    {
+      "path": "notebooks/archived/06_thesis_master_final_analysis.ipynb",
+      "bytes": 128980,
+      "sha256": "21bf3a0834d041f7ed918c7550be46603efa534f8c1a8a4982c4414636a53476"
+    },
+    {
+      "path": "notebooks/notebook_manifest.json",
+      "bytes": 3436,
+      "sha256": "815c6edcadbe296bdb54fccec83553edaff5a49526b829131b852867c30de92e"
+    },
+    {
+      "path": "results/README.md",
+      "bytes": 546,
+      "sha256": "dc80fcfa10ff9e3cfb3e21ca716605e83e5e2a9923b60cfed7b8e3d679cf9f4b"
+    },
+    {
+      "path": "results/expected/README.md",
+      "bytes": 2030,
+      "sha256": "afe1384f4bf4cefa4a4c0cffcabedb2cdf5485a0de4473d312a0bb2c23b64128"
+    },
+    {
+      "path": "results/expected/REFERENCE_RESULTS.md",
+      "bytes": 2342,
+      "sha256": "3a6766e2101d36d3af3e27dc289a0cc8a7840fbf14eb6e58a0e038a6545c28db"
+    },
+    {
+      "path": "results/expected/comparison_tolerances.json",
+      "bytes": 1074,
+      "sha256": "a2d2376eead4e7fb8dec5663a66a5337be10de5168f89b0c541f24e7a05ffe24"
+    },
+    {
+      "path": "results/expected/expected_metrics.json",
+      "bytes": 5018,
+      "sha256": "81b51e3c250b997ec4505dc416120bc184b3eba2200ed3e817f121372c1fbc8c"
+    },
+    {
+      "path": "results/expected/figures/FIG_CROSS_MODEL_DECISION_AGREEMENT_CI.png",
+      "bytes": 104997,
+      "sha256": "1b2496d445d1944bdb83f9309c2102edee40045bd88b09edd003102477fccc62"
+    },
+    {
+      "path": "results/expected/figures/FIG_CROSS_MODEL_MLL_MAE_CI.png",
+      "bytes": 90778,
+      "sha256": "5a8d4e205d060073165b6067fac741b7299b6845031e7e1004a31074f6a4b71d"
+    },
+    {
+      "path": "results/expected/figures/FIG_CROSS_MODEL_PRESERVATION_MEMORY.png",
+      "bytes": 136218,
+      "sha256": "7dbc9a4e9a343f6e6503800b25d7a3a3e34c1236cdbb1f974db6b2e0ad88bf68"
+    },
+    {
+      "path": "results/expected/figures/FIG_LLAMA_PROMPT_METHOD_AGREEMENT_HEATMAP.png",
+      "bytes": 270624,
+      "sha256": "795688fcca13405e44604c6ae245fc4504ec86025d2bc86087f545b53d00b12f"
+    },
+    {
+      "path": "results/expected/figures/FIG_LLAMA_THRESHOLD_SHIFT_VS_FP16_CALIBRATION_LOO.png",
+      "bytes": 728386,
+      "sha256": "1d986c474fc775576480d8aaa6d077271fe84ede855976b1511c4f86b1afd672"
+    },
+    {
+      "path": "results/expected/figures/FIG_MISTRAL_ALL6_HEADROOM_DIRECTIONAL_PUSH_HEATMAP.png",
+      "bytes": 495209,
+      "sha256": "2939826e541ba55432a1b2ac31181cbbed2e132500a6e203bc682fbf11d9a394"
+    },
+    {
+      "path": "results/expected/figures/FIG_MISTRAL_PROMPT_METHOD_AGREEMENT_HEATMAP.png",
+      "bytes": 376622,
+      "sha256": "ed9a899943c3872134f47699bfb7ac7bddbaa2acf42780d64be07a107e47810b"
+    },
+    {
+      "path": "results/expected/figures/FIG_MISTRAL_THRESHOLD_SHIFT_VS_FP16_CALIBRATION_LOO.png",
+      "bytes": 856166,
+      "sha256": "87927495e09d5ac2353bd2548f56584c9a4b905c7948f21b986a11432c57e718"
+    },
+    {
+      "path": "results/expected/figures/LLAMA_BOUNDARY_OVERVIEW.png",
+      "bytes": 799260,
+      "sha256": "c1feae8003ddb5ab43a4172275a96439cb98eb1d9a0eaf83135e51c1fac09beb"
+    },
+    {
+      "path": "results/expected/tables/FINAL_TABLE_PRESERVATION_VS_MEMORY.csv",
+      "bytes": 2168,
+      "sha256": "03873fdfc77d32c5fe7ffd6eb3c354d90499ad9f19306451d03b04cd77236cda"
+    },
+    {
+      "path": "results/expected/tables/TABLE_BOUNDARY_PROMPT_CLUSTER_CONTRASTS.csv",
+      "bytes": 2602,
+      "sha256": "2e1a888bf65fbfa8e52f323f0e3ab299704b5668716609edf3eb9dae4dda05b7"
+    },
+    {
+      "path": "results/expected/tables/TABLE_CORE_PRESERVATION_SUMMARY.csv",
+      "bytes": 2143,
+      "sha256": "0631c73bf224c6cd7b57ffe558fd1b12b08e5fd36dad832d173c442efd0999c3"
+    },
+    {
+      "path": "results/expected/tables/TABLE_CROSS_MODEL_BNB_REPLICATION.csv",
+      "bytes": 808,
+      "sha256": "2ed17786c5639974a273ae981dcf2c1dea4eb014b569b8b28a6a617c4468d885"
+    },
+    {
+      "path": "results/expected/tables/TABLE_DECISION_PRESERVATION.csv",
+      "bytes": 1328,
+      "sha256": "26dd4e1be8a26e650fa76a45e1789198127440990a0edc0a1112b8085ed6c73c"
+    },
+    {
+      "path": "results/expected/tables/TABLE_PROMPT_CLUSTER_BOOTSTRAP_CI.csv",
+      "bytes": 5735,
+      "sha256": "23ea84019eaeb4837757b82e3b5b78ad48acf0a34df4cf7ab8f7df63e7b63c2e"
+    },
+    {
+      "path": "results/expected/tables/TABLE_QUANT_THRESHOLD_SHIFT_VS_FP16_LOO_RANGE_SUMMARY.csv",
+      "bytes": 1132,
+      "sha256": "b52af47cb7a5255b6726bf5967b5e84fdd46c51ea737703d110027d9f527fcc2"
+    },
+    {
+      "path": "results/expected/tables/TABLE_WITHIN_PROMPT_RANK_FIDELITY.csv",
+      "bytes": 1230,
+      "sha256": "439c1bc03dfcd5efea9dda4d2a99ba134172ddd9aff13d6066430d610aac93a8"
+    },
+    {
+      "path": "results/expected/tables/THESIS_HEADLINE_RESULTS.csv",
+      "bytes": 1292,
+      "sha256": "52d07d3a8bfb041c407b12633f37935351b9c58d5698bbc61c28ad73474ae5fc"
+    }
+  ]
+}

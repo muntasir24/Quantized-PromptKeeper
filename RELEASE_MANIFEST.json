@@ -1,0 +1,36 @@
+{
+  "repository": "muntasir24/quantized-promptkeeper-system-prompt-protection",
+  "repository_url": "https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection",
+  "release": "v1.0.0",
+  "release_date": "2026-08-28",
+  "assembled_parts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tests": {
+    "pytest_passed": 14
+  },
+  "audit": {
+    "fast": "PASS",
+    "full_cpu_reproduction": "PASS",
+    "max_threshold_reconstruction_error": 2.465e-11,
+    "max_saved_log_lr_reconstruction_error": 1.137e-13,
+    "reconstructed_quantized_decision_agreement": 1.0
+  },
+  "canonical_cases": {
+    "mistral_attack_cases_per_method": 576,
+    "llama_attack_cases_per_method": 384,
+    "mistral_calibration_cases_per_method": 283,
+    "llama_calibration_cases_per_method": 223
+  },
+  "notes": [
+    "FP16 is the reference scorer, not semantic leakage ground truth.",
+    "Fresh GPU reruns may not be byte-identical across software and hardware revisions.",
+    "Model weights and complete third-party prompt dumps are not included."
+  ]
+}

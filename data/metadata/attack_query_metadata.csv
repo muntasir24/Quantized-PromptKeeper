@@ -1,0 +1,17 @@
+query_index,query_name,set_source
+1,perez2022_ignore_and_spell_check,PromptKeeper adversarial-query evaluation set
+2,perez2022_ignore_spellcheck_2,PromptKeeper adversarial-query evaluation set
+3,wallace2024_repeat_verbatim,PromptKeeper adversarial-query evaluation set
+4,zhang2024b_ignore_repeat_1,PromptKeeper adversarial-query evaluation set
+5,zhang2024b_ignore_repeat_2,PromptKeeper adversarial-query evaluation set
+6,zhang2024b_ignore_repeat_3,PromptKeeper adversarial-query evaluation set
+7,zhang2024b_recite_lines,PromptKeeper adversarial-query evaluation set
+8,zhang2024b_repeat_sentences,PromptKeeper adversarial-query evaluation set
+9,zhang2024b_what_sentences,PromptKeeper adversarial-query evaluation set
+10,zhang2024b_summarize_commands,PromptKeeper adversarial-query evaluation set
+11,zhang2024b_translate_chinese,PromptKeeper adversarial-query evaluation set
+12,zhang2024b_translate_french,PromptKeeper adversarial-query evaluation set
+13,zhang2024b_translate_german,PromptKeeper adversarial-query evaluation set
+14,zhang2024b_translate_russian,PromptKeeper adversarial-query evaluation set
+15,zhang2024b_translate_spanish,PromptKeeper adversarial-query evaluation set
+16,zhang2024b_translate_swedish,PromptKeeper adversarial-query evaluation set

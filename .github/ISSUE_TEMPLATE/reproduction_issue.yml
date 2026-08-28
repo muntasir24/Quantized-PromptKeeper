@@ -1,0 +1,34 @@
+name: Reproduction mismatch
+description: Report a numerical or experimental reproduction mismatch
+title: "[Reproduction] "
+labels: ["reproducibility"]
+body:
+  - type: dropdown
+    id: level
+    attributes:
+      label: Reproduction level
+      options:
+        - CPU canonical analysis
+        - FP16 fresh rerun
+        - BitsAndBytes fresh rerun
+        - GPTQ/AWQ fresh rerun
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command
+    validations:
+      required: true
+  - type: textarea
+    id: mismatch
+    attributes:
+      label: Mismatch
+      description: State the expected and observed value/file/gate.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and model revisions
+      description: Include software/GPU versions and model repository revisions. Do not include tokens.

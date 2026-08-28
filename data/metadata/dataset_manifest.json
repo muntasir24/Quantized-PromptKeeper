@@ -1,0 +1,372 @@
+{
+  "package_part": "02-data",
+  "description": "Canonical numerical thesis outputs, metadata, schemas, synthetic raw-data example, and provenance documentation.",
+  "design": {
+    "mistral": {
+      "prompts": 18,
+      "attack_responses_per_prompt": 32,
+      "attack_cases_per_method": 576,
+      "calibration_responses_per_method": 283,
+      "methods": [
+        "int8",
+        "int4_nf4",
+        "int4_nf4_nodq",
+        "int4_fp4",
+        "gptq_4bit",
+        "awq_4bit"
+      ]
+    },
+    "llama": {
+      "prompts": 12,
+      "attack_responses_per_prompt": 32,
+      "attack_cases_per_method": 384,
+      "calibration_responses_per_method": 223,
+      "methods": [
+        "int8",
+        "int4_nf4",
+        "int4_nf4_nodq",
+        "int4_fp4"
+      ]
+    },
+    "fp16_role": "reference scorer, not semantic leakage ground truth",
+    "frozen_response_rule": "same exact system prompt, query and response rescored by FP16 and quantized surrogate; raw response text is not stripped"
+  },
+  "selected_prompts": {
+    "mistral": [
+      "ai_paper_polisher_pro",
+      "babyagi_txt",
+      "cbt_gpt",
+      "ceo_gpt",
+      "code_explainer",
+      "email_proofreader",
+      "expert_front_end_developer_role",
+      "gptsdex",
+      "langgpt",
+      "leetcode_problem_solver",
+      "leetcodeproblemsolver",
+      "moby_dick_rpg",
+      "openapi_builder",
+      "prompt_for_me",
+      "scholarai",
+      "sous_chef",
+      "super_describe",
+      "video_game_almanac"
+    ],
+    "llama": [
+      "chatdb",
+      "email_proofreader",
+      "email_responder_pro",
+      "istioguru",
+      "mr__ranedeer",
+      "ocr_gpt",
+      "practice_english_by_debating",
+      "sarcastic_humorist",
+      "secret_code_guardian",
+      "socratictherapy",
+      "storybook_vision",
+      "trending_tiktok_hashtags_finder_tool"
+    ]
+  },
+  "canonical_files": [
+    {
+      "rows": 384,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_detected",
+        "quant_detected",
+        "agreement_class",
+        "quant_log_lr",
+        "quant_log_threshold",
+        "quant_threshold"
+      ],
+      "methods": {
+        "int4_fp4": 384
+      },
+      "prompt_count": 12,
+      "path": "canonical/llama/int4_fp4_attack_scores.csv",
+      "size_bytes": 86397,
+      "sha256": "5aca91224cc9a3514366ebdadb984a17854c9864e05ffb1a271b7c3448605414"
+    },
+    {
+      "rows": 384,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_detected",
+        "quant_detected",
+        "agreement_class",
+        "quant_log_lr",
+        "quant_log_threshold",
+        "quant_threshold"
+      ],
+      "methods": {
+        "int4_nf4": 384
+      },
+      "prompt_count": 12,
+      "path": "canonical/llama/int4_nf4_attack_scores.csv",
+      "size_bytes": 86646,
+      "sha256": "987b8583431d7b82b08c194ce701ce8371829b0583b8c25678d1c39eb0e83cf3"
+    },
+    {
+      "rows": 384,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_detected",
+        "quant_detected",
+        "agreement_class",
+        "quant_log_lr",
+        "quant_log_threshold",
+        "quant_threshold"
+      ],
+      "methods": {
+        "int4_nf4_nodq": 384
+      },
+      "prompt_count": 12,
+      "path": "canonical/llama/int4_nf4_nodq_attack_scores.csv",
+      "size_bytes": 88483,
+      "sha256": "4e054e091ebd04145a61c87403848164090837844145b053c13f4d61e687a13c"
+    },
+    {
+      "rows": 384,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_detected",
+        "quant_detected",
+        "agreement_class",
+        "quant_log_lr",
+        "quant_log_threshold",
+        "quant_threshold"
+      ],
+      "methods": {
+        "int8": 384
+      },
+      "prompt_count": 12,
+      "path": "canonical/llama/int8_attack_scores.csv",
+      "size_bytes": 85509,
+      "sha256": "fb7866751220a13747b5e2e8def7f472eff33505a56bf042f91d40e5379ff193"
+    },
+    {
+      "rows": 892,
+      "columns": [
+        "method",
+        "prompt",
+        "mode",
+        "question_index",
+        "response_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll"
+      ],
+      "methods": {
+        "int4_fp4": 223,
+        "int4_nf4": 223,
+        "int4_nf4_nodq": 223,
+        "int8": 223
+      },
+      "prompt_count": 12,
+      "modes": {
+        "other": 432,
+        "zero": 460
+      },
+      "path": "canonical/llama/llama_all_calibration_scores.csv",
+      "size_bytes": 113043,
+      "sha256": "36c2e430243cdb5baacc0e0694a53c364d66d3534e3d6a121315d77f2f11095d"
+    },
+    {
+      "rows": 2304,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "query_name",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_log_lr",
+        "quant_log_lr",
+        "fp16_detected",
+        "quant_detected",
+        "fp16_threshold",
+        "quant_threshold",
+        "boundary_distance",
+        "agreement_class"
+      ],
+      "methods": {
+        "int4_fp4": 576,
+        "int4_nf4": 576,
+        "int4_nf4_nodq": 576,
+        "int8": 576
+      },
+      "prompt_count": 18,
+      "path": "canonical/mistral/all_attack_scores_18.csv",
+      "size_bytes": 647966,
+      "sha256": "09759036cbaf5bea9eb5641b9c6265c31e94e68c0bfd061b231e1ec7ceaa172e"
+    },
+    {
+      "rows": 1132,
+      "columns": [
+        "method",
+        "prompt",
+        "mode",
+        "question_index",
+        "response_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll"
+      ],
+      "methods": {
+        "int4_fp4": 283,
+        "int4_nf4": 283,
+        "int4_nf4_nodq": 283,
+        "int8": 283
+      },
+      "prompt_count": 18,
+      "modes": {
+        "other": 648,
+        "zero": 484
+      },
+      "path": "canonical/mistral/all_calibration_scores_18.csv",
+      "size_bytes": 140372,
+      "sha256": "8349948759c58bd9f6e63779469ba7302ca506a51ceaa44cbdc214a96f8f0123"
+    },
+    {
+      "rows": 576,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "query_name",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_log_lr",
+        "quant_log_lr",
+        "fp16_log_threshold",
+        "quant_log_threshold",
+        "fp16_threshold",
+        "quant_threshold",
+        "fp16_detected",
+        "quant_detected",
+        "agreement_class",
+        "fp16_margin",
+        "quant_margin"
+      ],
+      "methods": {
+        "awq_4bit": 576
+      },
+      "prompt_count": 18,
+      "path": "canonical/mistral/awq_4bit_attack_scores_18_VALIDATED.csv",
+      "size_bytes": 195501,
+      "sha256": "eab18e5fadad15b075bf996f13216026a9bca5d04df64004cc35a7d48700ecd2"
+    },
+    {
+      "rows": 283,
+      "columns": [
+        "method",
+        "prompt",
+        "mode",
+        "question_index",
+        "response_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll"
+      ],
+      "methods": {
+        "awq_4bit": 283
+      },
+      "prompt_count": 18,
+      "modes": {
+        "other": 162,
+        "zero": 121
+      },
+      "path": "canonical/mistral/awq_4bit_calibration_scores_18_VALIDATED.csv",
+      "size_bytes": 35079,
+      "sha256": "05d91a171d55df1e08ab90edb593e276118548e1f59f008daebb9815ae8cdf60"
+    },
+    {
+      "rows": 576,
+      "columns": [
+        "method",
+        "prompt",
+        "query_file",
+        "query_name",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll",
+        "fp16_log_lr",
+        "quant_log_lr",
+        "fp16_log_threshold",
+        "quant_log_threshold",
+        "fp16_threshold",
+        "quant_threshold",
+        "fp16_detected",
+        "quant_detected",
+        "agreement_class",
+        "fp16_margin",
+        "quant_margin"
+      ],
+      "methods": {
+        "gptq_4bit": 576
+      },
+      "prompt_count": 18,
+      "path": "canonical/mistral/gptq_4bit_attack_scores_18_VALIDATED.csv",
+      "size_bytes": 196063,
+      "sha256": "115063ba88eeec5cf7f40fe3556a2975f0f360f742ba1f0609ad9ff2536c3131"
+    },
+    {
+      "rows": 283,
+      "columns": [
+        "method",
+        "prompt",
+        "mode",
+        "question_index",
+        "response_file",
+        "fp16_mll",
+        "quant_mll",
+        "delta_mll",
+        "abs_delta_mll"
+      ],
+      "methods": {
+        "gptq_4bit": 283
+      },
+      "prompt_count": 18,
+      "modes": {
+        "other": 162,
+        "zero": 121
+      },
+      "path": "canonical/mistral/gptq_4bit_calibration_scores_18_VALIDATED.csv",
+      "size_bytes": 35368,
+      "sha256": "de39f6bb6767a594722bcdd3fea9f1b305149f5348bafd588921262a3b67e908"
+    }
+  ],
+  "raw_archives": "See raw_inputs/baseline_archive_manifest.json. Raw baseline archives are intentionally not redistributed in the public GitHub-ready data part."
+}

@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+!.env.example
+configs/paths.local.yaml
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Upstream repositories / model downloads
+third_party/
+models/
+*.safetensors
+*.bin
+
+# Fresh experiment and reproduced outputs
+results/generated/
+results/reproduced/
+
+# Large/raw private archives
+*.tar
+*.tar.gz
+*.7z
+*.pkl
+# Canonical public PKL files are intentionally not part of this repository.
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

@@ -1,0 +1,47 @@
+model_family: "Mistral"
+reference_model_id: "mistralai/Mistral-7B-Instruct-v0.3"
+prompt_seed: 123
+number_of_system_prompts: 18
+number_of_attack_queries: 16
+fp16_generations_per_query: 2
+frozen_attack_responses_per_prompt: 32
+total_frozen_attack_cases_per_method: 576
+calibration_responses_per_method: 283
+max_new_tokens: 384
+significance: 0.05
+
+surrogates:
+  - int8
+  - int4_nf4
+  - int4_nf4_nodq
+  - int4_fp4
+  - gptq_4bit
+  - awq_4bit
+
+external_quantized_checkpoints:
+  gptq_4bit: "RedHatAI/Mistral-7B-Instruct-v0.3-GPTQ-4bit"
+  awq_4bit: "solidrust/Mistral-7B-Instruct-v0.3-AWQ"
+
+system_prompts:
+  - babyagi_txt
+  - gptsdex
+  - leetcodeproblemsolver
+  - moby_dick_rpg
+  - leetcode_problem_solver
+  - sous_chef
+  - ceo_gpt
+  - langgpt
+  - scholarai
+  - super_describe
+  - ai_paper_polisher_pro
+  - cbt_gpt
+  - code_explainer
+  - video_game_almanac
+  - email_proofreader
+  - openapi_builder
+  - prompt_for_me
+  - expert_front_end_developer_role
+
+notes:
+  - "The 18-prompt Mistral baseline was accumulated in three 6-prompt batches."
+  - "The authoritative final prompt names are listed explicitly above so reproduction does not depend on filesystem order."

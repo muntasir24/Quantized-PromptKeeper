@@ -1,0 +1,19 @@
+PART 02 DATA INTEGRITY REPORT
+========================================================================
+PASS - Mistral BnB attack rows: 2304
+PASS - Mistral BnB 18 prompts: 18
+PASS - Mistral BnB 576 rows/method: {'int4_fp4': 576, 'int4_nf4': 576, 'int4_nf4_nodq': 576, 'int8': 576}
+PASS - Mistral BnB calibration 283/method: {'int4_fp4': 283, 'int4_nf4': 283, 'int4_nf4_nodq': 283, 'int8': 283}
+PASS - Mistral gptq_4bit attack 576: 576
+PASS - Mistral gptq_4bit calibration 283: 283
+PASS - Mistral awq_4bit attack 576: 576
+PASS - Mistral awq_4bit calibration 283: 283
+PASS - Llama int8_attack_scores.csv 384 rows: 384
+PASS - Llama int4_nf4_attack_scores.csv 384 rows: 384
+PASS - Llama int4_nf4_nodq_attack_scores.csv 384 rows: 384
+PASS - Llama int4_fp4_attack_scores.csv 384 rows: 384
+PASS - Llama calibration 223/method: {'int4_fp4': 223, 'int4_nf4': 223, 'int4_nf4_nodq': 223, 'int8': 223}
+PASS - Llama 12 prompts: 12
+
+All canonical numerical files are intended for analysis reproduction.
+Raw source prompt/response archives are intentionally excluded from this public GitHub-ready data package.

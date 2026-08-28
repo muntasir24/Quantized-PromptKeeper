@@ -1,0 +1,23 @@
+{
+  "purpose": "Guidance for comparing a fresh reproduction with the archived expected outputs.",
+  "deterministic_cpu_analysis": {
+    "recommended_absolute_tolerance": 1e-09,
+    "decision_counts": "exact",
+    "row_counts": "exact",
+    "note": "With the supplied canonical CSVs and compatible numerical libraries, the analysis should match to floating-point precision."
+  },
+  "bootstrap": {
+    "repetitions": 20000,
+    "mistral_seed": 20260825,
+    "llama_seed": 20260826,
+    "note": "The stored confidence intervals are deterministic for the repository implementation and these seeds."
+  },
+  "loaded_vram": {
+    "comparison": "approximate across different software/GPU allocator environments",
+    "note": "The archived values measure loaded allocated GPU model memory, not the complete deployment footprint. Small changes can occur with library/checkpoint/runtime versions."
+  },
+  "figures": {
+    "pixel_exact_match_required": false,
+    "note": "Plot appearance can vary with Matplotlib/font versions; compare underlying tables rather than image bytes."
+  }
+}

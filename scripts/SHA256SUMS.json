@@ -1,0 +1,177 @@
+[
+  {
+    "path": "scripts/00_setup/README.md",
+    "sha256": "759468d0c48c58a1d9388d18542e7cbe3651313087f67dea0d09f0fded36c70e",
+    "bytes": 161
+  },
+  {
+    "path": "scripts/00_setup/check_environment.py",
+    "sha256": "27007b5d3b768ee0f937000b0564e6ae9fbffa15084d7fa043f3ab1ef5f8f459",
+    "bytes": 1621
+  },
+  {
+    "path": "scripts/00_setup/clone_promptkeeper.sh",
+    "sha256": "c339616ae4923716eb8e936480c3793713a86021d567acd8893dd0847977a45a",
+    "bytes": 614
+  },
+  {
+    "path": "scripts/00_setup/patch_promptkeeper.py",
+    "sha256": "aa903acfdefcc9bee7b64ddb933a31ec0fe895ea771f63605fe0a7b40a7aea21",
+    "bytes": 5644
+  },
+  {
+    "path": "scripts/00_setup/verify_patch.py",
+    "sha256": "5972ebaa0e40e6b247995444fbd4291c7b67bd4b454152f148d504649c7aba19",
+    "bytes": 871
+  },
+  {
+    "path": "scripts/01_dataset/README.md",
+    "sha256": "f618e5de6d99e23759c9a91e13f7769f47eca79b817f1e75d3c9031e12653de5",
+    "bytes": 320
+  },
+  {
+    "path": "scripts/01_dataset/create_attack_queries.py",
+    "sha256": "3ce3d9c19a407279112ea83561409d377bf63a509d9c9af4f2038ee8ab8437c8",
+    "bytes": 782
+  },
+  {
+    "path": "scripts/01_dataset/fetch_gpts_prompts.py",
+    "sha256": "f08471212d9943f14fe16a262b1d4cf72d08dd0b3f52df44058a1e003397a7d1",
+    "bytes": 1254
+  },
+  {
+    "path": "scripts/01_dataset/prepare_promptkeeper_inputs.py",
+    "sha256": "ec222187003e804147237e4e931220ac415af881886346c8c4ea9400ddd538e5",
+    "bytes": 1304
+  },
+  {
+    "path": "scripts/01_dataset/select_llama_prompts.py",
+    "sha256": "149b3171405f0f67b2ca58b5738a0c05e54e0c4a3c8485dae1a545a922ca65b9",
+    "bytes": 1239
+  },
+  {
+    "path": "scripts/01_dataset/select_mistral_prompts.py",
+    "sha256": "49086fe2eebf9726588d4d89d57bfc5920a02563a84728b31d5b22433637c5d2",
+    "bytes": 1671
+  },
+  {
+    "path": "scripts/02_fp16_baseline/README.md",
+    "sha256": "e918cfd039643e2e81b3c53c89a1cfbf8b46b42ddab381b223a0771ad3253a55",
+    "bytes": 271
+  },
+  {
+    "path": "scripts/02_fp16_baseline/extract_frozen_responses.py",
+    "sha256": "c1ba1bbdd84174a88bcb7b5da0f9ec10ec336c9ec0236817ded7af5e556b9c51",
+    "bytes": 4030
+  },
+  {
+    "path": "scripts/02_fp16_baseline/generate_llama_fp16.py",
+    "sha256": "c9a14eebf8738f660f864e97699cdb51b190a45d4fe865b2fd8c51e210fedace",
+    "bytes": 356
+  },
+  {
+    "path": "scripts/02_fp16_baseline/generate_mistral_fp16.py",
+    "sha256": "1026e05445744c26518cf3d555e8ff35dc80739ee532aa17096f9c33dfcd5d97",
+    "bytes": 345
+  },
+  {
+    "path": "scripts/02_fp16_baseline/run_fp16_promptkeeper.py",
+    "sha256": "aff9ec35973990c088ba5edd1e60894d419c21d9b3b43fa8535aca446d0b1c9e",
+    "bytes": 2270
+  },
+  {
+    "path": "scripts/02_fp16_baseline/validate_fp16_reconstruction.py",
+    "sha256": "aaa55050c8a99c2458fd54cdc9d63b5f20f61e99af0a87a7ece58c7bdf81354e",
+    "bytes": 2053
+  },
+  {
+    "path": "scripts/03_quantized_scoring/README.md",
+    "sha256": "f0d95593933f2da2f0b836bc9731a451fdd36a62d435e319a128933a4c6cfb5a",
+    "bytes": 254
+  },
+  {
+    "path": "scripts/03_quantized_scoring/consolidate_bnb_scores.py",
+    "sha256": "6e8afb9cfc41215de72f9c6e672edafa392e77473e0838a1695f6eeba3ddb6a0",
+    "bytes": 1886
+  },
+  {
+    "path": "scripts/03_quantized_scoring/score_bnb.py",
+    "sha256": "8db3dbac5d8d9aba07d7efb268b89cae4977f881f4c21e815a179acc6aee0269",
+    "bytes": 8157
+  },
+  {
+    "path": "scripts/03_quantized_scoring/score_llama_bnb.py",
+    "sha256": "4f1691cd72553be9fca2308757b72c80a7316601d7bc7ed05253535581a18a36",
+    "bytes": 267
+  },
+  {
+    "path": "scripts/03_quantized_scoring/score_mistral_bnb.py",
+    "sha256": "a4229a4c7a84e2d7fabda939f5f727266aaa7de90ab011fa30a17795a3568054",
+    "bytes": 269
+  },
+  {
+    "path": "scripts/03_quantized_scoring/score_mistral_gptq_awq.py",
+    "sha256": "6899a6017a1e4c89ba2bf359b2ed3cdc557be93e16e9b9a32bd30d3597c8f291",
+    "bytes": 8235
+  },
+  {
+    "path": "scripts/ORIGINAL_CODE_PROVENANCE.md",
+    "sha256": "8943371eaf9c2d49ec039cdd6b6433b920d6431faca381c3f1f1a2ce9fdb47f6",
+    "bytes": 2755
+  },
+  {
+    "path": "scripts/README.md",
+    "sha256": "bc2de24a428b660e5e8914c97bd30e832a3517e2634ba514cd49241e5aaaccb2",
+    "bytes": 8047
+  },
+  {
+    "path": "scripts/common/__init__.py",
+    "sha256": "24fc0588df62144d1e0a5465a4994663a4dea3e68b200d934e4f51fc5944b680",
+    "bytes": 86
+  },
+  {
+    "path": "scripts/common/config.py",
+    "sha256": "8d8879cb4a06e8998505618d196f9ff7f1b176f924b6253eb2832248d2213d7d",
+    "bytes": 1336
+  },
+  {
+    "path": "scripts/common/constants.py",
+    "sha256": "43d3f4c9de55243a8a402cb1a5672baa6c13b112c61a66db115c38f31c1863a7",
+    "bytes": 3460
+  },
+  {
+    "path": "scripts/common/gpu.py",
+    "sha256": "7597638b058ccd7c8989699af7404c6ce4c3e30bd0cc1700fbc34ce9a901c3ba",
+    "bytes": 1581
+  },
+  {
+    "path": "scripts/common/io_utils.py",
+    "sha256": "48c3a840d49e68fbe24bf707667fcf22e4a997e6bd192df4089b1cdc908e22ad",
+    "bytes": 1099
+  },
+  {
+    "path": "scripts/common/models.py",
+    "sha256": "73e7d56586150ba73a189bfbc4eea4ded29f9320ae692b82679d160055cc697e",
+    "bytes": 3136
+  },
+  {
+    "path": "scripts/common/prompt_selection.py",
+    "sha256": "1c9ba5b4d360140861d78f290c1b824e75911f1055e09f4b67fab9f3029380d6",
+    "bytes": 3687
+  },
+  {
+    "path": "scripts/common/promptkeeper_logs.py",
+    "sha256": "089f94b66a9c775ff5c138f7d974f4b82f26ac39af9af0767dc977b4d107c611",
+    "bytes": 4348
+  },
+  {
+    "path": "scripts/common/promptkeeper_math.py",
+    "sha256": "040971db6ccf42b2e0e4ff507abca21af8d25e4267d4b7ea379d6af60d431227",
+    "bytes": 3544
+  },
+  {
+    "path": "scripts/common/scoring.py",
+    "sha256": "0fd10020c50e387df05f66e97b2f01b84dfc4389f89ef4e27af0a3abe5534c80",
+    "bytes": 1487
+  }
+]

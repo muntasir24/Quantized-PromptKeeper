@@ -1,0 +1,26 @@
+[
+  {
+    "file": "ground_truth_fp16_baseline.pkl",
+    "size_bytes": 407970,
+    "sha256": "f5968acd3cf8a8dbddb296db9889d525b75883fd83d994d30ce2e9da4cacd0d8",
+    "included_in_public_data_zip": false
+  },
+  {
+    "file": "new_prompts_fp16_baseline.pkl",
+    "size_bytes": 396543,
+    "sha256": "beefee0f43dd573de9a7631977d93c7c0335e955e8b323ac368837dad1bc7778",
+    "included_in_public_data_zip": false
+  },
+  {
+    "file": "18_new_prompts_fp16_baseline.pkl",
+    "size_bytes": 392623,
+    "sha256": "797c30fa2fe232f74ec31042dec0b3880eb86045b0eff961a52009a1b0bc9451",
+    "included_in_public_data_zip": false
+  },
+  {
+    "file": "Llma_baseline.zip",
+    "size_bytes": 3465020,
+    "sha256": "17037bf74d80741013ce9e6e5f74587c4d7b5303a7c03636fbfe2df600051921",
+    "included_in_public_data_zip": false
+  }
+]

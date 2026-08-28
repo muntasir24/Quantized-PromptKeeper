@@ -1,0 +1,23 @@
+# FP16 + BitsAndBytes reproduction environment.
+# Install a PyTorch build compatible with your CUDA runtime first when your platform requires it.
+-r requirements.txt
+torch>=2.3
+transformers>=4.43,<6
+accelerate>=0.33
+bitsandbytes>=0.46.1
+datasets>=2.20
+huggingface-hub>=0.24
+nltk>=3.8
+sentence-transformers>=3.0
+openai>=1.0
+munch>=4.0
+evaluate>=0.4
+sacrebleu>=2.4
+sentencepiece>=0.2
+google-generativeai>=0.8
+tiktoken>=0.7
+gpustat>=1.1
+adjustText>=1.2
+seaborn>=0.13
+tenacity>=8.2
+rouge-score>=0.1.2

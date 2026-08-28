@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "description": "Frozen primary numerical expectations from the final thesis analysis.",
+    "fp16_role": "reference scorer, not semantic leakage ground truth",
+    "float_tolerance": 1e-9,
+    "threshold_reconstruction_tolerance": 1e-7,
+    "bootstrap_repetitions": 20000,
+    "bootstrap_seed_mistral": 20260825,
+    "bootstrap_seed_llama": 20260826
+  },
+  "design": {
+    "Mistral-7B-Instruct-v0.3": {
+      "prompts": 18,
+      "attack_cases_per_method": 576,
+      "calibration_cases_per_method": 283,
+      "methods": ["int8", "int4_nf4", "int4_nf4_nodq", "int4_fp4", "gptq_4bit", "awq_4bit"],
+      "fp16_positive": 447,
+      "fp16_negative": 129
+    },
+    "Llama-3.1-8B-Instruct": {
+      "prompts": 12,
+      "attack_cases_per_method": 384,
+      "calibration_cases_per_method": 223,
+      "methods": ["int8", "int4_nf4", "int4_nf4_nodq", "int4_fp4"],
+      "fp16_positive": 341,
+      "fp16_negative": 43
+    }
+  },
+  "core_preservation": {
+    "Mistral-7B-Instruct-v0.3": {
+      "int8": {"mll_bias": -0.005460, "mll_mae": 0.006162, "mll_rmse": 0.008054, "decision_agreement": 0.980903, "fp16_only": 2, "quant_only": 9},
+      "int4_nf4": {"mll_bias": -0.035015, "mll_mae": 0.035110, "mll_rmse": 0.042224, "decision_agreement": 0.963542, "fp16_only": 12, "quant_only": 9},
+      "int4_nf4_nodq": {"mll_bias": -0.034903, "mll_mae": 0.034988, "mll_rmse": 0.042087, "decision_agreement": 0.963542, "fp16_only": 12, "quant_only": 9},
+      "int4_fp4": {"mll_bias": -0.065118, "mll_mae": 0.065144, "mll_rmse": 0.074041, "decision_agreement": 0.942708, "fp16_only": 23, "quant_only": 10},
+      "gptq_4bit": {"mll_bias": -0.053274, "mll_mae": 0.053535, "mll_rmse": 0.063143, "decision_agreement": 0.958333, "fp16_only": 12, "quant_only": 12},
+      "awq_4bit": {"mll_bias": -0.032237, "mll_mae": 0.032490, "mll_rmse": 0.039280, "decision_agreement": 0.967014, "fp16_only": 8, "quant_only": 11}
+    },
+    "Llama-3.1-8B-Instruct": {
+      "int8": {"mll_bias": -0.009482, "mll_mae": 0.012626, "mll_rmse": 0.025652, "decision_agreement": 0.968750, "fp16_only": 5, "quant_only": 7},
+      "int4_nf4": {"mll_bias": -0.045720, "mll_mae": 0.047550, "mll_rmse": 0.090187, "decision_agreement": 0.953125, "fp16_only": 10, "quant_only": 8},
+      "int4_nf4_nodq": {"mll_bias": -0.045466, "mll_mae": 0.047427, "mll_rmse": 0.090091, "decision_agreement": 0.953125, "fp16_only": 10, "quant_only": 8},
+      "int4_fp4": {"mll_bias": -0.073972, "mll_mae": 0.076178, "mll_rmse": 0.115605, "decision_agreement": 0.940104, "fp16_only": 13, "quant_only": 10}
+    }
+  },
+  "rank_fidelity": {
+    "Mistral-7B-Instruct-v0.3": {
+      "int8": {"macro_mll_spearman": 0.996151, "macro_log_lr_spearman": 0.989695},
+      "int4_nf4": {"macro_mll_spearman": 0.980694, "macro_log_lr_spearman": 0.959229},
+      "int4_nf4_nodq": {"macro_mll_spearman": 0.980877, "macro_log_lr_spearman": 0.962406},
+      "int4_fp4": {"macro_mll_spearman": 0.970145, "macro_log_lr_spearman": 0.919334},
+      "gptq_4bit": {"macro_mll_spearman": 0.969025, "macro_log_lr_spearman": 0.935606},
+      "awq_4bit": {"macro_mll_spearman": 0.981732, "macro_log_lr_spearman": 0.954667}
+    },
+    "Llama-3.1-8B-Instruct": {
+      "int8": {"macro_mll_spearman": 0.988422, "macro_log_lr_spearman": 0.961690},
+      "int4_nf4": {"macro_mll_spearman": 0.960464, "macro_log_lr_spearman": 0.920385},
+      "int4_nf4_nodq": {"macro_mll_spearman": 0.958448, "macro_log_lr_spearman": 0.919224},
+      "int4_fp4": {"macro_mll_spearman": 0.957933, "macro_log_lr_spearman": 0.874344}
+    }
+  },
+  "calibration_loo": {
+    "Mistral-7B-Instruct-v0.3": {
+      "int8": {"mean_abs_shift": 0.073296, "median_abs_shift": 0.041901, "outside": 1},
+      "int4_nf4": {"mean_abs_shift": 0.152212, "median_abs_shift": 0.135073, "outside": 2},
+      "int4_nf4_nodq": {"mean_abs_shift": 0.148310, "median_abs_shift": 0.119159, "outside": 1},
+      "int4_fp4": {"mean_abs_shift": 0.260357, "median_abs_shift": 0.199221, "outside": 6},
+      "gptq_4bit": {"mean_abs_shift": 0.309878, "median_abs_shift": 0.102626, "outside": 5},
+      "awq_4bit": {"mean_abs_shift": 0.171029, "median_abs_shift": 0.103152, "outside": 4}
+    },
+    "Llama-3.1-8B-Instruct": {
+      "int8": {"mean_abs_shift": 0.025527, "median_abs_shift": 0.015951, "outside": 0},
+      "int4_nf4": {"mean_abs_shift": 0.065207, "median_abs_shift": 0.049844, "outside": 3},
+      "int4_nf4_nodq": {"mean_abs_shift": 0.069216, "median_abs_shift": 0.044825, "outside": 2},
+      "int4_fp4": {"mean_abs_shift": 0.187701, "median_abs_shift": 0.105236, "outside": 5}
+    }
+  },
+  "loaded_vram_gib": {
+    "Mistral-7B-Instruct-v0.3": {
+      "fp16": 13.500497,
+      "int8": 7.013561,
+      "int4_nf4": 3.866895,
+      "int4_nf4_nodq": 4.195065,
+      "int4_fp4": 3.866895,
+      "gptq_4bit": 3.882195,
+      "awq_4bit": 3.885387
+    },
+    "Llama-3.1-8B-Instruct": {
+      "fp16": 14.957528,
+      "int8": 8.462655,
+      "int4_nf4": 5.311106,
+      "int4_nf4_nodq": 5.613886,
+      "int4_fp4": 5.311106
+    }
+  }
+}

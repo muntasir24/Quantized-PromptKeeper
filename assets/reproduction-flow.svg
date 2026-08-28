@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Animated PromptKeeper reproduction flow">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="250" rx="28" fill="url(#bg)"/>
+  <text x="600" y="48" fill="#f8fafc" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">Reproduction Pipeline</text>
+  <path id="route" d="M105 140 H1090" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" text-anchor="middle">
+    <g transform="translate(110 140)"><circle r="36" fill="#1d4ed8"/><text y="5" fill="white">FP16</text><text y="64" fill="#cbd5e1">generate once</text></g>
+    <g transform="translate(340 140)"><circle r="36" fill="#7c3aed"/><text y="5" fill="white">FREEZE</text><text y="64" fill="#cbd5e1">exact P,Q,Y</text></g>
+    <g transform="translate(575 140)"><circle r="36" fill="#0f766e"/><text y="5" fill="white">SCORE</text><text y="64" fill="#cbd5e1">FP16 + quant</text></g>
+    <g transform="translate(810 140)"><circle r="36" fill="#b45309"/><text y="5" fill="white">CAL</text><text y="64" fill="#cbd5e1">own threshold</text></g>
+    <g transform="translate(1045 140)"><circle r="36" fill="#15803d"/><text y="5" fill="white">AUDIT</text><text y="64" fill="#cbd5e1">reproduce</text></g>
+  </g>
+  <circle r="9" fill="#67e8f9" filter="url(#glow)">
+    <animateMotion dur="4.4s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
+  </circle>
+  <circle r="5" fill="#fef08a" filter="url(#glow)">
+    <animateMotion dur="4.4s" begin="-1.5s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#c4b5fd" filter="url(#glow)">
+    <animateMotion dur="4.4s" begin="-3s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
+  </circle>
+</svg>

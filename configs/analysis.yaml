@@ -1,0 +1,36 @@
+random_seed: 20260825
+bootstrap:
+  repetitions: 20000
+  confidence_level: 0.95
+  resampling_unit: "system prompt"
+  interval: "percentile"
+
+metrics:
+  likelihood_fidelity:
+    - bias
+    - mae
+    - rmse
+  rank_fidelity:
+    method: "Spearman"
+    grouping: "within each system prompt, then macro-average across prompts"
+    quantities:
+      - mll
+      - log_lr
+  decision_preservation:
+    - agreement
+    - fp16_positive_to_quantized_negative_disagreement
+    - fp16_negative_to_quantized_positive_disagreement
+  calibration:
+    - leave_one_calibration_response_out_threshold_sensitivity
+  memory:
+    - loaded_allocated_gpu_vram
+    - vram_saving_percent
+
+boundary_diagnostics:
+  fp16_margin: "fp16_log_lr - fp16_log_threshold"
+  quant_margin: "quant_log_lr - quant_log_threshold"
+  headroom: "abs(fp16_margin)"
+  margin_shift: "quant_margin - fp16_margin"
+  directional_push: "-sign(fp16_margin) * margin_shift"
+  interpretation: "positive directional_push means movement toward the decision boundary"
+  status: "study-defined diagnostics; not part of original PromptKeeper"

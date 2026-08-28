@@ -1,0 +1,23 @@
+{
+  "tests/README.md": "2710fa19fa5384d0aa2a7a079d58e94fe8f200cb4b454489051f024ef12440b5",
+  "tests/conftest.py": "d5459eb6d802428438623055ba5b076d95bd78a911b16017f851544a2db5f9f6",
+  "tests/test_case_alignment.py": "a6ebf537f387464ba90a5a34686fdb0b538c763f8b863e008b0155c705068741",
+  "tests/test_config_contract.py": "c2134f76bcc68610e887a890877e0d02103d59e03503420679e04d2ce1f8d1fd",
+  "tests/test_dataset_integrity.py": "3f8a34c502edbfe23f35d337248d53c7458f7710a4c096df8e61fe441670aa0f",
+  "tests/test_documentation_guardrails.py": "cd435a5a0d671901ac6c6cb6d93bc6f9a3434f181b9f979326ebae290f52ad4f",
+  "tests/test_primary_metrics.py": "5d5714ed84ca6baf59b4125930462841dfed8b93b57f73e61ec795af145278b4",
+  "tests/test_promptkeeper_math.py": "f6ebdb1609cd8916c91ff2bceba7a5843ec6b346a3ef97da42829dfd2184a6bd",
+  "tests/test_promptkeeper_reconstruction.py": "8a13f835ad9df3e81ebab993b4419e247e8d6cef01dd56f82a3bff81eb41adb4",
+  "tests/test_vram_contract.py": "3024c0dbe16afd1e076fea87b0c22cd182794e42122e07ca5078c7e82fd15f99",
+  "validation/FINAL_AUDIT_GATES.md": "33a1554e14efc858fbad8251306aba1adc754daf24d64211992e269c45019b29",
+  "validation/README.md": "9aeabfd2712f0195519719a918c1831c4219d5ae2cebd034fc7e0809f1f86d88",
+  "validation/_common.py": "a977ba640127f506c6c8ccf1a9ac9c03d4e6abf92c097b6dee20e573aaf86d46",
+  "validation/expected_metrics.json": "81b51e3c250b997ec4505dc416120bc184b3eba2200ed3e817f121372c1fbc8c",
+  "validation/final_audit.py": "ae0ffb7d090606420e7d0d39d0827c2f4a9aa85eb431779d2a16e8ff0fa2cb75",
+  "validation/validate_calibration_alignment.py": "c44f89a91d421fc73606df0815280aebd6f9ab21f1297c2000e7bc849bc6e5dc",
+  "validation/validate_dataset_structure.py": "25281e391aeac77c84b84ee6cc64a364e2d683244480d2b9ae121be241e294f5",
+  "validation/validate_expected_metrics.py": "cbd187d2e7a35f101171ed7b3afa45f5382eafe3eb2949fd87d4ad35eb3da5ce",
+  "validation/validate_frozen_case_alignment.py": "66699495b54af55b400e1ea88399482763dc7cece82c74366fd07ac180089b0d",
+  "validation/validate_input_checksums.py": "0efc5ed0ccd731417dc79d692d5985fb81636b6755b944479c97e9949f02b3df",
+  "validation/validate_promptkeeper_reconstruction.py": "6185f90b068872760c1012fd1dc2c502fb4690b79bd94dc4ba73bda456dfea03"
+}

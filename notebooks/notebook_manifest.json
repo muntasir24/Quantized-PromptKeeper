@@ -1,0 +1,64 @@
+{
+  "notebooks": [
+    {
+      "public_name": "01_mistral_fp16_generation_prompts_13_18.ipynb",
+      "source_name": "18-prompts-part-1.ipynb",
+      "purpose": "Original Mistral FP16 extension notebook used to generate prompts 13-18.",
+      "original_sha256": "af8acd323a91cfdc81336ad5ca842dfaf9eaa3896aef295eac4f1bf85919b48e",
+      "public_sha256": "bafe1969128dbe048058b0e59dee22a356ce301aa7945316119967c3e131b8a6",
+      "outputs_stripped": true,
+      "user_specific_identifiers_sanitised": true,
+      "primary_reproduction_entrypoint": false
+    },
+    {
+      "public_name": "02_mistral_merge_18_prompt_dataset.ipynb",
+      "source_name": "18-prompts-part-3.ipynb",
+      "purpose": "Original CPU merge/integrity notebook that combined the Mistral batches into the final 18-prompt dataset.",
+      "original_sha256": "ead820ce1a1c11a0ffbd73b44a8181be7e89016659c206d2cc7c4d51bff21486",
+      "public_sha256": "08a6b242bcab89fd19e3750ede86e248e3616c966ada8749f63f444ec81cb661",
+      "outputs_stripped": true,
+      "user_specific_identifiers_sanitised": true,
+      "primary_reproduction_entrypoint": false
+    },
+    {
+      "public_name": "03_llama_quantization_full.ipynb",
+      "source_name": "notebook-a-llama-quantization(1).ipynb",
+      "purpose": "Original Llama-3.1-8B-Instruct quantization notebook for INT8, NF4, NF4-noDQ, and FP4.",
+      "original_sha256": "df7d92368dbb21bd78875185d4fcd5f4f0aa73e2839e556374b3e4c71ac1b68a",
+      "public_sha256": "b5a6518a5846008843c9f6ce21c00fe4828c168d89186b7532ab6b8f858fa904",
+      "outputs_stripped": true,
+      "user_specific_identifiers_sanitised": true,
+      "primary_reproduction_entrypoint": false
+    },
+    {
+      "public_name": "04_mistral_gptq_awq_full_validation.ipynb",
+      "source_name": "PromptKeeper_GPTQ_AWQ_Full_Validation_v2.ipynb",
+      "purpose": "Final GPTQ/AWQ exact-response validation notebook for the 18-prompt Mistral frozen benchmark.",
+      "original_sha256": "c0a90589a4009b4f20391c3bdff1f578e4adf865d4b5a07871efcb0f774a538e",
+      "public_sha256": "b4903fe4e5e11c6c1214ecb51c46f3ce3760d377aba16f4dea2a518743f47aaf",
+      "outputs_stripped": true,
+      "user_specific_identifiers_sanitised": true,
+      "primary_reproduction_entrypoint": false
+    },
+    {
+      "public_name": "05_final_cpu_robustness_pareto.ipynb",
+      "source_name": "PromptKeeper_Final_CPU_Robustness_and_Pareto_Analysis_v2.ipynb",
+      "purpose": "Final CPU robustness/Pareto notebook used for calibration robustness and fidelity-memory analysis.",
+      "original_sha256": "fd7313516a9f899f9b3318eee897fd5d748a5852d5d8ad303c648875d494104d",
+      "public_sha256": "4e591524b0cfaba598e2a5e96fa8105adc4a3ebaf0942c1bba2e6170856c57e7",
+      "outputs_stripped": true,
+      "user_specific_identifiers_sanitised": true,
+      "primary_reproduction_entrypoint": false
+    },
+    {
+      "public_name": "06_thesis_master_final_analysis.ipynb",
+      "source_name": "PromptKeeper_Thesis_Master_Final_Analysis.ipynb",
+      "purpose": "Master final analysis notebook that consolidates the thesis-facing statistical analyses and figures.",
+      "original_sha256": "c182c0dccb51ebf008ecc273090697069fe5e710ab06f399ce67adf90e9e5187",
+      "public_sha256": "9ba1a209cd2534e3404faba31c745c9ceccf39c7a4a659f787c1afb4aed24b14",
+      "outputs_stripped": true,
+      "user_specific_identifiers_sanitised": true,
+      "primary_reproduction_entrypoint": false
+    }
+  ]
+}

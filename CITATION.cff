@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the thesis/repository and the original PromptKeeper work."
+title: "Quantization for Efficient PromptKeeper System Prompt Protection"
+type: software
+authors:
+  - family-names: "Muntasir"
+    given-names: "Md. Aziz"
+version: "1.0.0"
+date-released: "2026-08-28"
+keywords:
+  - PromptKeeper
+  - system prompt protection
+  - large language models
+  - quantization
+  - reproducibility
+  - INT8
+  - NF4
+  - GPTQ
+  - AWQ
+license: MIT
+repository-code: "https://github.com/muntasir24/Quantized-PromptKeeper"
+
+url: "https://github.com/muntasir24/Quantized-PromptKeeper"

@@ -1,0 +1,40 @@
+bitsandbytes:
+  int8:
+    load_in_8bit: true
+
+  int4_nf4:
+    load_in_4bit: true
+    bnb_4bit_quant_type: "nf4"
+    bnb_4bit_use_double_quant: true
+    bnb_4bit_compute_dtype: "float16"
+
+  int4_nf4_nodq:
+    load_in_4bit: true
+    bnb_4bit_quant_type: "nf4"
+    bnb_4bit_use_double_quant: false
+    bnb_4bit_compute_dtype: "float16"
+
+  int4_fp4:
+    load_in_4bit: true
+    bnb_4bit_quant_type: "fp4"
+    bnb_4bit_use_double_quant: true
+    bnb_4bit_compute_dtype: "float16"
+
+mistral_external_4bit:
+  gptq_4bit:
+    checkpoint: "RedHatAI/Mistral-7B-Instruct-v0.3-GPTQ-4bit"
+  awq_4bit:
+    checkpoint: "solidrust/Mistral-7B-Instruct-v0.3-AWQ"
+
+scoring:
+  output: "mean log-likelihood over response tokens"
+  preserve_response_text_exactly: true
+  strip_response_text: false
+
+calibration:
+  fit_distribution: "Gaussian"
+  groups:
+    - zero
+    - other
+  threshold_significance: 0.05
+  threshold_solver: "bracketed Brent root solve in log-likelihood-ratio space"

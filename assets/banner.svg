@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Quantized PromptKeeper">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.5" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="26" fill="url(#g)"/>
+  <g fill="none" stroke="#93c5fd" stroke-opacity="0.32">
+    <circle cx="105" cy="110" r="60"/>
+    <circle cx="1095" cy="110" r="60"/>
+    <path d="M180 110 H1020" stroke-dasharray="8 14"/>
+  </g>
+  <text x="600" y="94" text-anchor="middle" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">Quantized PromptKeeper</text>
+  <text x="600" y="140" text-anchor="middle" fill="#dbeafe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Frozen-response likelihood fidelity · calibration · decision preservation · VRAM</text>
+  <rect x="-350" y="0" width="260" height="220" fill="url(#shine)" transform="skewX(-18)">
+    <animate attributeName="x" from="-350" to="1450" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

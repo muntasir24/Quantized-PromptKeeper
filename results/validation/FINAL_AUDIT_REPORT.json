@@ -1,0 +1,49 @@
+{
+  "audit": "Quantized PromptKeeper public reproduction final audit",
+  "timestamp_utc": "2026-08-28T13:31:28.994288+00:00",
+  "repo_root": "/run/media/moon/1F1CA4B038C5337F/001REPO/Quantized-PromptKeeper",
+  "fp16_role": "reference scorer, not semantic leakage ground truth",
+  "full_analysis_requested": false,
+  "gates": {
+    "input_checksums": {
+      "status": "PASS",
+      "detail": 30
+    },
+    "dataset_structure": {
+      "status": "PASS",
+      "detail": {
+        "mistral_attack_rows": 3456,
+        "llama_attack_rows": 1536
+      }
+    },
+    "frozen_case_alignment": {
+      "status": "PASS",
+      "detail": {
+        "mistral_cases": 576,
+        "llama_cases": 384
+      }
+    },
+    "calibration_alignment": {
+      "status": "PASS",
+      "detail": {
+        "mistral_reference_calibration": 283,
+        "llama_reference_calibration": 223
+      }
+    },
+    "promptkeeper_reconstruction": {
+      "status": "PASS",
+      "detail": {
+        "max_threshold_error": 2.4646951146678475e-11,
+        "max_log_lr_error": 1.1368683772161603e-13,
+        "prompt_method_gates": 156
+      }
+    },
+    "expected_primary_metrics": {
+      "status": "PASS",
+      "detail": {
+        "surrogate_rows_checked": 10
+      }
+    }
+  },
+  "overall": "PASS"
+}

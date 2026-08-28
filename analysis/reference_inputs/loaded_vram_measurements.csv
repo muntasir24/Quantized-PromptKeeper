@@ -1,0 +1,13 @@
+model,method,loaded_allocated_gib,fp16_loaded_allocated_gib,memory_saving_vs_fp16_pct,measurement_scope,gpu
+Llama-3.1-8B-Instruct,fp16,14.957528114318848,14.957528114318848,0.0,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Llama-3.1-8B-Instruct,int8,8.462655067443848,14.957528114318848,43.42210154803223,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Llama-3.1-8B-Instruct,int4_nf4,5.311105728149414,14.957528114318848,64.49208928402354,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Llama-3.1-8B-Instruct,int4_nf4_nodq,5.613885879516602,14.957528114318848,62.467823315388415,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Llama-3.1-8B-Instruct,int4_fp4,5.311105728149414,14.957528114318848,64.49208928402354,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,fp16,13.500496864318848,13.500496864318848,0.0,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,int8,7.013561248779297,13.500496864318848,48.04960647547872,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,int4_nf4,3.8668947219848633,13.500496864318848,71.35738957723196,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,int4_nf4_nodq,4.195065498352051,13.500496864318848,68.92658440268666,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,int4_fp4,3.8668947219848633,13.500496864318848,71.35738957723196,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,gptq_4bit,3.882195472717285,13.500496864318848,71.2440548541755,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4
+Mistral-7B-Instruct-v0.3,awq_4bit,3.885387420654297,13.500496864318848,71.2204116655648,loaded PyTorch allocated GPU model memory after load; not total application footprint,Tesla T4

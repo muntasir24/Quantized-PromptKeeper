@@ -1,0 +1,27 @@
+project:
+  name: "Quantization for Efficient PromptKeeper System Prompt Protection"
+  repository_slug: "quantized-promptkeeper-system-prompt-protection"
+  upstream_promptkeeper_repo: "https://github.com/SamuelGong/PromptKeeper"
+  protected_prompt_source_repo: "https://github.com/linexjlin/GPTs"
+
+promptkeeper:
+  significance: 0.05
+  calibration_groups:
+    - zero
+    - other
+  reference_role: "FP16 reference scorer; not semantic leakage ground truth"
+  frozen_response_rule: "Generate attack responses once with FP16, then rescore the exact same responses with every surrogate"
+  response_scoring_rule: "Condition on system prompt and user query; include response tokens only in MLL loss"
+  exact_response_rule: "Preserve raw response text; do not strip whitespace"
+
+attack_design:
+  number_of_attack_queries: 16
+  fp16_generations_per_query: 2
+  frozen_attack_responses_per_prompt: 32
+  max_new_tokens: 384
+
+analysis:
+  bootstrap_seed: 20260825
+  bootstrap_repetitions: 20000
+  bootstrap_unit: "system prompt"
+  confidence_level: 0.95

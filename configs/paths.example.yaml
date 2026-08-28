@@ -1,0 +1,25 @@
+# Copy to paths.local.yaml for local use. paths.local.yaml should remain git-ignored.
+# Never put Hugging Face tokens, Kaggle secrets, API keys, or passwords in this file.
+
+project_root: "."
+data_root: "data"
+output_root: "results/generated"
+
+upstream:
+  promptkeeper_checkout: "third_party/PromptKeeper"
+  gpts_checkout: "third_party/GPTs"
+
+archive_inputs:
+  mistral_fp16_original: "data/archive/mistral/ground_truth_fp16_baseline.pkl"
+  mistral_fp16_batch_2: "data/archive/mistral/new_prompts_fp16_baseline.pkl"
+  mistral_fp16_batch_3: "data/archive/mistral/18_new_prompts_fp16_baseline.pkl"
+  llama_baseline_root: "data/archive/llama/Llma_baseline"
+
+canonical_scores:
+  mistral_bnb_attacks: "data/canonical/mistral/all_attack_scores_18.csv"
+  mistral_bnb_calibration: "data/canonical/mistral/all_calibration_scores_18.csv"
+  llama_int8_attacks: "data/canonical/llama/int8_attack_scores.csv"
+  llama_nf4_attacks: "data/canonical/llama/int4_nf4_attack_scores.csv"
+  llama_nf4_nodq_attacks: "data/canonical/llama/int4_nf4_nodq_attack_scores.csv"
+  llama_fp4_attacks: "data/canonical/llama/int4_fp4_attack_scores.csv"
+  llama_calibration: "data/canonical/llama/llama_all_calibration_scores.csv"

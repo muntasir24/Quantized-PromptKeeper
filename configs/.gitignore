@@ -1,0 +1,4 @@
+paths.local.yaml
+*.secret.yaml
+.env
+.env.*

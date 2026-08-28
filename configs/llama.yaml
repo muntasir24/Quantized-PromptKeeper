@@ -1,0 +1,35 @@
+model_family: "Llama"
+reference_model_id: "meta-llama/Llama-3.1-8B-Instruct"
+prompt_seed: 9
+number_of_system_prompts: 12
+number_of_attack_queries: 16
+fp16_generations_per_query: 2
+frozen_attack_responses_per_prompt: 32
+total_frozen_attack_cases_per_method: 384
+calibration_responses_per_method: 223
+max_new_tokens: 384
+significance: 0.05
+
+surrogates:
+  - int8
+  - int4_nf4
+  - int4_nf4_nodq
+  - int4_fp4
+
+system_prompts:
+  - storybook_vision
+  - chatdb
+  - practice_english_by_debating
+  - sarcastic_humorist
+  - trending_tiktok_hashtags_finder_tool
+  - email_responder_pro
+  - secret_code_guardian
+  - istioguru
+  - email_proofreader
+  - ocr_gpt
+  - socratictherapy
+  - mr__ranedeer
+
+notes:
+  - "GPTQ and AWQ were not part of the Llama replication."
+  - "The explicit final prompt list is authoritative for reproducing the reported Llama experiment."
