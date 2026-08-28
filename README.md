@@ -26,7 +26,7 @@
 
 This repository is the reproducibility package for the Work **“Quantization for Efficient PromptKeeper System Prompt Protection.”** It studies whether quantized versions of the same base LLM can replace the FP16 likelihood scorer used by PromptKeeper while reducing loaded GPU VRAM and preserving the numerical and decision behaviour of the FP16 reference.
 
-**Repository:** [https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection](https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection)
+**Repository:** [https://github.com/muntasir24/Quantized-PromptKeeper](https://github.com/muntasir24/quantized-promptkeeper-system-prompt-protection)
 
 **Final package audit:** [`RELEASE_AUDIT.md`](RELEASE_AUDIT.md)
 
